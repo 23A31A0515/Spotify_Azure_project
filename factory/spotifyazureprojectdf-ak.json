@@ -1,0 +1,16 @@
+{
+	"name": "spotifyazureprojectdf-ak",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "afe6fdf3-d9e0-4014-b513-ecf0fb7974a2",
+		"tenantId": "377383c2-3be0-4e01-b2c8-8526d5e58adb"
+	}
+}
